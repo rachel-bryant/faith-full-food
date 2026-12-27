@@ -19,7 +19,7 @@ function Home() {
             {/* banana logo --> purpose page */}
             <Link to="/Plot"><img title="Go to: Plot" id="blueberry" className="fruit" src={`images/fruit/blueberry.png`}/></Link>
             {/* berry logo --> places page */}
-            <Link to="/Places"><img title="Go to: Places" id="berry" className="fruit" src={`images/fruit/berry.png`}/></Link>
+            {/* <Link to="/Places"><img title="Go to: Places" id="berry" className="fruit" src={`images/fruit/berry.png`}/></Link> */}
             {/* grapes logo --> play your part page */}
             <Link to="/PlayYourPart"><img title="Go to: Play Your Part" id="grapes" className="fruit" src={`images/fruit/grapes.png`}/></Link>
         </div>

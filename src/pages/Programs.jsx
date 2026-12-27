@@ -39,6 +39,7 @@ function Programs() {
     return (
         <>
         <Navbar />
+        <span id="top"></span>
         <h1 className="programs-header">Programs</h1>
         {/* collective narrative project */}
         <img id="cnp" className="programs-img" src={`images/programs/CNP.png`} />
@@ -49,8 +50,8 @@ function Programs() {
             <Person id="bethany" photo={`images/headshots/Bethany.png`} name="Bethany Hader Crabbs" description="Bethany Hader Crabbs serves as the Director of Care and Children's Ministry at University Park United Methodist Church. Passionate about spiritual formation and caring for others, she has dedicated her ministry to helping people grow in faith and connection." podcast={`audio/bethany_podcast.mp3`} className="orange-person"/>
             <Person photo={`images/headshots/Nate.png`} name="Nate Preisinger" description="Nate Preisinger is a pastor at Bethany Lutheran Church and serves on the board. He also played a key role in creating the Bethany Lutheran podcast studio, helping expand opportunities for meaningful conversations." podcast={`audio/nate_podcast.mp3`} podcast2={`audio/nate_podcast_2.mp3`} className="orange-person"/>
             <Person photo={`images/headshots/Epignosis.jpg`} name="Epignosis" description="Epignosis is a graduate student in the Health Informatics program at the University of Denver and originally from Ghana in West Africa. His work and studies explore the ways technology can improve healthcare systems and outcomes." podcast={`audio/epignosis_podcast.mp3`} podcast2={`audio/epignosis_podcast_2.mp3`} className="orange-person"/>
-            <Person id="gabbi" photo={`images/headshots/Gabbi.JPG`} name="Gabbi Ohaya" description="Gabrielle &quot;Gabbi&quot; Ohaya is a Denver native, educator, entrepreneur, and community builder whose work is rooted in food justice and neighborhood connection. After careers in education, nonprofit leadership, business development, and the food industry, she co-founded FaithFull Food, where she serves as Director of Business Development. Gabbi is passionate about creating opportunities that bring people together through food, partnership, and joyful community." podcast={`audio/gabbi_podcast.mp3`} className="orange-person"/>
             <Person id="embra" photo={`images/headshots/Embra.png`} name="Embra Daylie" description="Embra Daylie has been a member of University Park United Methodist Church for more than two decades and has long been committed to strengthening communities through food and service. Inspired by his work with Agape and alongside Carolyn Tarr, he helped launch a community grow program that fostered connection and shared purpose. Today, he co-leads FaithFull Food, continuing to cultivate partnerships that nourish both people and neighborhoods." podcast={`audio/embra_podcast.mp3`} className="orange-person"/>
+            <Person id="natef" photo={`images/headshots/NateF.png`} name="Nate Flory" description="Denver Public Library - Central Library - Community Resources Supervisor. Join us this week as we explore the resource center of the Central Library in downtown Denver. Nate, walks us through the various ways we can learn about and get involved with the important work that they do." podcast={`audio/natef_podcast.mp3`} className="orange-person"></Person>
         </div>
         {/* DO FOOD */}
         <img id="do-food" src={`${import.meta.env.BASE_URL}images/programs/do-food.png`} className="programs-img do-food" />

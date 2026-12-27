@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 
-function Person({ photo, name, title, description, className, podcast, podcast2, id }) {
+function Person({ photo, name, email, title, description, className, podcast, podcast2, id }) {
     const [open, setOpen] = useState(false);
     const [podcastHeight, setPodcastHeight] = useState('100%');
     const podcastRef = useRef(null);
@@ -43,13 +43,17 @@ function Person({ photo, name, title, description, className, podcast, podcast2,
                     <p className="name">{name || 'Name'}</p>
                 </section>
                 <p className="title">{(title)}</p>
+                <a className="email" href={`mailto:${email}`}>{email}</a>
                 {hasPodcasts && (
                     <div ref={podcastRef}>
                         {podcast && <label className="podcast-label">Podcast:<audio src={podcast} controls/></label>}
                         {podcast2 && <label className="podcast-label">Part 2:<audio src={podcast2} controls/></label>}
                     </div>
                 )}
-                <p className="description">{description || 'description'}</p>
+                <p className="description">
+                    {email && <><a className='email email-desc' href={`mailto:${email}`}>{email}</a></>}
+                    {description || 'description'}
+                </p>
             </div>
         </>
     )

@@ -8,6 +8,7 @@ function Plot() {
         <>
         <Navbar />
         {/* INTRO */}
+        <span id="top"></span>
         <h1 className="purpose-header">Plot</h1>
         {/* big hairy audacious goals */}
         <img className="purpose-main-img" src={`images/purpose/bahg.png`} />

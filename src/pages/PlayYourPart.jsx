@@ -6,6 +6,7 @@ function PlayYourPart() {
     return (
         <>
         <Navbar />
+        <span id="top"></span>
         <h1 className="part-header">Play Your Part</h1>
         <div className="part-section">
             <p>There is space for everyone to do their part and we hope you will join us in our movement!</p>
