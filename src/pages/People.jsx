@@ -60,6 +60,10 @@ function People() {
             <Video videoSrc={`images/thumbnails/crafts.png`} title="Come craft with Alycea first Sunday of the month at 12:30pm!" video="https://drive.google.com/file/d/1Q1s20CQr2726fwA5N25T7dwjt5nGU2C0/preview" />
             <Video videoSrc={`images/thumbnails/sassy.png`} title="Join us on second Sundays to put service in action!" video="https://drive.google.com/file/d/10prU3JNJX8mrPVpVmGOKUYXAgRJhx3WY/preview" />
         </div>
+        <div className="people-content">
+            <h1 className="people-content-header">&#128226;&emsp;Announcements&emsp;&#128226;</h1>
+            <p>We are extremely proud of the work of our Fellows. Due to cultural differences, FaithFull Food is no longer working with University Park United Methodist Church. Our decision to move from their space doesn’t change the impact of our Fellow’s work. We will be sharing more about our departure from University Park UMC in the new year as it has supported us in creating tools and resources to help to advance social and environmental justice in faith spaces. Check out our Fellows work and get in touch if you have an idea or partnership with our Fellows! <a className="people-email" href="mailto:info@faithfull.food">info@faithfull.food</a> </p>
+        </div>
         {/* <div className="people-section">
         
         </div> */}

@@ -4,6 +4,7 @@ import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
 import Project from '../components/Project.jsx';
 import Person from '../components/Person.jsx';
+import Video from '../components/Video.jsx';
 
 function Programs() {
     const book_images = ["cover.png", "1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg", "7.jpg", "8.jpg", "9.jpg", "10.jpg"];
@@ -78,7 +79,10 @@ function Programs() {
         {/* HYDROPONICS */}
         {/* <img id="hydroponics" src="../images/programs/" className="programs-img" /> */}
         <section id="hydroponics" />
-        <Project title="Hydroponics" desc="We are learning an indoor grow project at University Park UMC. The first of its kind, this project aspires to connect disparate yet proximal communities within the building to provide year-round produce for our neighbors in need. Please reach out if you are interested in learning more, or if your church would like to join our first cohort of hydroponic churches, launching in early 2027. "/>
+        <Project title="Hydroponics" desc={<>
+            <p>We are learning an indoor grow project at University Park UMC. The first of its kind, this project aspires to connect disparate yet proximal communities within the building to provide year-round produce for our neighbors in need. Please reach out if you are interested in learning more, or if your church would like to join our first cohort of hydroponic churches, launching in early 2027.</p>
+            <Video className2="hydro-video" className="orange-video" videoSrc={`images/thumbnails/hydroponics.png`} video="https://drive.google.com/file/d/1HD1Iz2vJ3hW5oZTpMfXK9Z1f7Oh4S6Vb/preview" />
+        </>}/>
         {/* GROWING CHURCH CULTURE */}
         {/* <img id="culture" src="../images/programs/" className="programs-img" /> */}
         <section id="culture" />
@@ -88,7 +92,7 @@ function Programs() {
         <Project title="FoodEs" desc={<>
             <p>We love food and we know the best food comes from recipes and people that are often locked out of participation in the food industry. Because we know good food, we've created a program that works with Food Entrepreneurs (FoodEs) from around the world who cook with love and seek places to share and distribute what they've made. Come back soon to catch some of our featured entrepreneurs and where to find them.</p>
             <p>Are you interested in learning more about our Food Entrepreneurs? Please reach out to &nbsp;
-            <a className="programs-email" href="mailto:Gabbi@faithfull.food">Gabbi@faithfull.food</a></p>
+            <a className="programs-email" href="mailto:Carolyn@faithfull.food">Carolyn@faithfull.food</a></p>
             <video id="foodes-video" src="video/foodes.mp4" controls />
         </>} />
         <Footer />

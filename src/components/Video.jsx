@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-function Video({ title, video, videoSrc, className }) {
+function Video({ title, video, videoSrc, className, className2 }) {
     const [playing, setPlaying] = useState(false);
     
     function playVideo() {
@@ -9,12 +9,12 @@ function Video({ title, video, videoSrc, className }) {
 
     return (
         <>
-        <div className="video-block">
-            <p>{ title || "Title"}</p>
-            <div className={"video"}>
+        <div className={`video-block ${className2}`}>
+            {title && <p>{ title }</p>}
+            <div className={`video ${className}`}>
                 {!playing && (
                     <>
-                    <img src={videoSrc} className="thumbnail"/>
+                    <img src={videoSrc} className={`thumbnail`}/>
                     <button className="play-btn" onClick={playVideo}>&#9658;</button>
                     </>
                 )}

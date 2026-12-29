@@ -51,7 +51,7 @@ function Home() {
         </div>
 
         {/* Monday blast goes here! */}
-        <img id="monday-blast" src="images/home/monday_blast.png" />
+        {/* <img id="monday-blast" src="images/home/monday_blast.png" /> */}
 
         <div id="mail-list">
             <div className="home-main">
